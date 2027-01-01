@@ -43,7 +43,7 @@
     "diff": "^9.0.0",
     "nip07-awaiter": "^1.1.0",
     "nostr-tools": "^2.26.0",
-    "sanitize-html": "^2.18.1"
+    "sanitize-html": "^2.19.0"
   },
   "imports": {
     "#lib/*": "./src/lib/*"
